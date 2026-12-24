@@ -71,78 +71,78 @@ The global workforce management (WFM), time tracking, and labor costing software
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[Plane (`makeplane/plane`)](https://github.com/makeplane/plane)** [![GitHub stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers)  
+- **[Plane (`makeplane/plane`)](https://github.com/makeplane/plane)** [![GitHub_Stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers)  
   Open-source project and sprint management platform providing work-log estimation and issue-level effort tracking for engineering resource allocation.
 
-- **[Odoo Community Timesheets & Accounting (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community Timesheets & Accounting (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   LGPL-3.0 modular open-source ERP suite automatically converting employee project/task timesheets into Analytic Accounting cost-center entries and profit-and-loss reports.
 
-- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Open-source BI platform for building custom SQL labor-cost vs. revenue margin dashboards directly over Kimai, ERPNext, or PostgreSQL timesheet tables.
 
-- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   GPL-3.0 full-featured open-source ERP uniting employee timesheets, Activity Cost rates, Project profitability ledgers, and multi-dimensional Cost Center general ledger allocations.
 
-- **[ActivityWatch (`ActivityWatch/activitywatch`)](https://github.com/ActivityWatch/activitywatch)** [![GitHub stars](https://img.shields.io/github/stars/ActivityWatch/activitywatch?style=social&color=white)](https://github.com/ActivityWatch/activitywatch/stargazers)  
+- **[ActivityWatch (`ActivityWatch/activitywatch`)](https://github.com/ActivityWatch/activitywatch)** [![GitHub_Stars](https://img.shields.io/github/stars/ActivityWatch/activitywatch?style=social&color=white)](https://github.com/ActivityWatch/activitywatch/stargazers)  
   MPL-2.0 automated, privacy-first local time tracker capturing active application and project window time to audit and allocate engineering/knowledge-worker hours.
 
-- **[OpenProject (`opf/openproject`)](https://github.com/opf/openproject)** [![GitHub stars](https://img.shields.io/github/stars/opf/openproject?style=social&color=white)](https://github.com/opf/openproject/stargazers)  
+- **[OpenProject (`opf/openproject`)](https://github.com/opf/openproject)** [![GitHub_Stars](https://img.shields.io/github/stars/opf/openproject?style=social&color=white)](https://github.com/opf/openproject/stargazers)  
   GPL-3.0 open-source project management suite featuring integrated Time and Cost tracking, unit cost rates per user, and real-time project budget burn reports.
 
-- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   AGPL-3.0 self-hosted PHP/Laravel accounting platform supporting project time tracking, cost-center tagging, and double-entry general ledger reporting.
 
-- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   GPL-3.0 open-source HR and payroll suite allocating employee salary structures, overtime, and payroll components across departments, branches, and ERPNext cost centers.
 
-- **[SolidTime (`solidtime-io/solidtime`)](https://github.com/solidtime-io/solidtime)** [![GitHub stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers)  
+- **[SolidTime (`solidtime-io/solidtime`)](https://github.com/solidtime-io/solidtime)** [![GitHub_Stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers)  
   AGPL-3.0 modern open-source Laravel and Vue time-tracking platform (Clockify/Toggl alternative) supporting project budgets, billable/cost rates, and team utilization analytics.
 
-- **[Ever Gauzy (`ever-co/ever-gauzy`)](https://github.com/ever-co/ever-gauzy)** [![GitHub stars](https://img.shields.io/github/stars/ever-co/ever-gauzy?style=social&color=white)](https://github.com/ever-co/ever-gauzy/stargazers)  
+- **[Ever Gauzy (`ever-co/ever-gauzy`)](https://github.com/ever-co/ever-gauzy)** [![GitHub_Stars](https://img.shields.io/github/stars/ever-co/ever-gauzy?style=social&color=white)](https://github.com/ever-co/ever-gauzy/stargazers)  
   AGPL-3.0 open-source ERP/CRM/HRM platform uniting employee time tracking, hourly cost/bill rates, project expense allocation, and automated invoicing.
 
-- **[Dolibarr ERP/CRM (`Dolibarr/dolibarr`)](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
+- **[Dolibarr ERP/CRM (`Dolibarr/dolibarr`)](https://github.com/Dolibarr/dolibarr)** [![GitHub_Stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
   GPL-3.0 modular PHP open-source ERP suite offering project time consumption tracking, employee hourly cost valuation, and double-entry accounting exports.
 
-- **[Beancount (`beancount/beancount`)](https://github.com/beancount/beancount)** [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers)  
+- **[Beancount (`beancount/beancount`)](https://github.com/beancount/beancount)** [![GitHub_Stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers)  
   Programmatic plain-text double-entry accounting allocating payroll and contractor expenses across project sub-accounts.
 
-- **[Redmine (`redmine/redmine`)](https://github.com/redmine/redmine)** [![GitHub stars](https://img.shields.io/github/stars/redmine/redmine?style=social&color=white)](https://github.com/redmine/redmine/stargazers)  
+- **[Redmine (`redmine/redmine`)](https://github.com/redmine/redmine)** [![GitHub_Stars](https://img.shields.io/github/stars/redmine/redmine?style=social&color=white)](https://github.com/redmine/redmine/stargazers)  
   GPL-2.0 flexible project management web application with built-in per-issue time tracking, activity-based effort reporting, and custom cost-allocation plugins.
 
-- **[Kimai (`kimai/kimai`)](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+- **[Kimai (`kimai/kimai`)](https://github.com/kimai/kimai)** [![GitHub_Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
   AGPL-3.0 self-hosted time-tracking platform supporting both internal employee cost rates and external billing rates, project/customer budgets, custom cost-center tags, and CSV/PDF/Excel financial exports.
 
-- **[Wakapi (`muety/wakapi`)](https://github.com/muety/wakapi)** [![GitHub stars](https://img.shields.io/github/stars/muety/wakapi?style=social&color=white)](https://github.com/muety/wakapi/stargazers)  
+- **[Wakapi (`muety/wakapi`)](https://github.com/muety/wakapi)** [![GitHub_Stars](https://img.shields.io/github/stars/muety/wakapi?style=social&color=white)](https://github.com/muety/wakapi/stargazers)  
   GPL-3.0 minimalist, self-hosted WakaTime-compatible coding time tracker for automated developer-hour attribution across repositories and projects.
 
-- **[Watson (`TailorDev/Watson`)](https://github.com/TailorDev/Watson)** [![GitHub stars](https://img.shields.io/github/stars/TailorDev/Watson?style=social&color=white)](https://github.com/TailorDev/Watson/stargazers)  
+- **[Watson (`TailorDev/Watson`)](https://github.com/TailorDev/Watson)** [![GitHub_Stars](https://img.shields.io/github/stars/TailorDev/Watson?style=social&color=white)](https://github.com/TailorDev/Watson/stargazers)  
   Fast CLI time tracker outputting tag-grouped JSON/CSV logs for custom labor-costing scripts.
 
-- **[TimeTagger (`almarklein/timetagger`)](https://github.com/almarklein/timetagger)** [![GitHub stars](https://img.shields.io/github/stars/almarklein/timetagger?style=social&color=white)](https://github.com/almarklein/timetagger/stargazers)  
+- **[TimeTagger (`almarklein/timetagger`)](https://github.com/almarklein/timetagger)** [![GitHub_Stars](https://img.shields.io/github/stars/almarklein/timetagger?style=social&color=white)](https://github.com/almarklein/timetagger/stargazers)  
   GPL-3.0 interactive visual timeline time tracker with tag-based cost allocation, target-hour tracking, and instant CSV/PDF reporting.
 
-- **[Timewarrior (`GothenburgBitFactory/timewarrior`)](https://github.com/GothenburgBitFactory/timewarrior)** [![GitHub stars](https://img.shields.io/github/stars/GothenburgBitFactory/timewarrior?style=social&color=white)](https://github.com/GothenburgBitFactory/timewarrior/stargazers)  
+- **[Timewarrior (`GothenburgBitFactory/timewarrior`)](https://github.com/GothenburgBitFactory/timewarrior)** [![GitHub_Stars](https://img.shields.io/github/stars/GothenburgBitFactory/timewarrior?style=social&color=white)](https://github.com/GothenburgBitFactory/timewarrior/stargazers)  
   MIT-licensed command-line time tracking tool with tag-based filtering and scriptable JSON/CSV exports for engineering labor allocation.
 
-- **[Traggo (`traggo/server`)](https://github.com/traggo/server)** [![GitHub stars](https://img.shields.io/github/stars/traggo/server?style=social&color=white)](https://github.com/traggo/server/stargazers)  
+- **[Traggo (`traggo/server`)](https://github.com/traggo/server)** [![GitHub_Stars](https://img.shields.io/github/stars/traggo/server?style=social&color=white)](https://github.com/traggo/server/stargazers)  
   GPL-3.0 tag-based self-hosted time-tracking server in Go enabling multi-dimensional labor allocation across arbitrary cost-center, client, and department tags.
 
-- **[Taiga (`kaleidos-ventures/taiga-back`)](https://github.com/kaleidos-ventures/taiga-back)** [![GitHub stars](https://img.shields.io/github/stars/kaleidos-ventures/taiga-back?style=social&color=white)](https://github.com/kaleidos-ventures/taiga-back/stargazers)  
+- **[Taiga (`kaleidos-ventures/taiga-back`)](https://github.com/kaleidos-ventures/taiga-back)** [![GitHub_Stars](https://img.shields.io/github/stars/kaleidos-ventures/taiga-back?style=social&color=white)](https://github.com/kaleidos-ventures/taiga-back/stargazers)  
   MPL-2.0 open-source agile project management platform with sprint effort tracking and issue-level resource allocation.
 
-- **[LedgerSMB (`ledgersmb/LedgerSMB`)](https://github.com/ledgersmb/LedgerSMB)** [![GitHub stars](https://img.shields.io/github/stars/ledgersmb/LedgerSMB?style=social&color=white)](https://github.com/ledgersmb/LedgerSMB/stargazers)  
+- **[LedgerSMB (`ledgersmb/LedgerSMB`)](https://github.com/ledgersmb/LedgerSMB)** [![GitHub_Stars](https://img.shields.io/github/stars/ledgersmb/LedgerSMB?style=social&color=white)](https://github.com/ledgersmb/LedgerSMB/stargazers)  
   GPL-2.0 PostgreSQL-backed open-source double-entry accounting and ERP system supporting project/department cost centers, timecards, and auditable labor journal entries.
 
-- **[Titra (`kromitgmbh/titra`)](https://github.com/kromitgmbh/titra)** [![GitHub stars](https://img.shields.io/github/stars/kromitgmbh/titra?style=social&color=white)](https://github.com/kromitgmbh/titra/stargazers)  
+- **[Titra (`kromitgmbh/titra`)](https://github.com/kromitgmbh/titra)** [![GitHub_Stars](https://img.shields.io/github/stars/kromitgmbh/titra?style=social&color=white)](https://github.com/kromitgmbh/titra/stargazers)  
   GPL-3.0 open-source project time tracking and team-capacity tool with billable/cost reporting and self-hosted Docker deployment.
 
-- **[Tryton (`tryton/tryton`)](https://github.com/tryton/tryton)** [![GitHub stars](https://img.shields.io/github/stars/tryton/tryton?style=social&color=white)](https://github.com/tryton/tryton/stargazers)  
+- **[Tryton (`tryton/tryton`)](https://github.com/tryton/tryton)** [![GitHub_Stars](https://img.shields.io/github/stars/tryton/tryton?style=social&color=white)](https://github.com/tryton/tryton/stargazers)  
   GPL-3.0 modular Python open-source business platform offering analytic accounting trees, employee timesheet cost calculation, and project invoicing.
 
-- **[Baralga (`baralga/baralga`)](https://github.com/baralga/baralga)** [![GitHub stars](https://img.shields.io/github/stars/baralga/baralga?style=social&color=white)](https://github.com/baralga/baralga/stargazers)  
+- **[Baralga (`baralga/baralga`)](https://github.com/baralga/baralga)** [![GitHub_Stars](https://img.shields.io/github/stars/baralga/baralga?style=social&color=white)](https://github.com/baralga/baralga/stargazers)  
   Lightweight Eclipse-licensed desktop and web project time tracker with Excel/CSV cost exports.
 
 - **[TimeTrex Community Edition (`TimeTrex`)](https://timetrex.com)**  
@@ -174,3 +174,12 @@ Thank you for exploring **Awesome-Labor-Costing-Allocation**! If this curated li
 
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Labor-Costing-Allocation&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Labor-Costing-Allocation_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Labor-Costing-Allocation_growth.svg">
+  </picture>
+</a>

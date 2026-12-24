@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Grid -->
+  <g stroke="#334155" stroke-width="1" opacity="0.25">
+    <line x1="0" y1="75" x2="1200" y2="75"/>
+    <line x1="0" y1="150" x2="1200" y2="150"/>
+    <line x1="0" y1="225" x2="1200" y2="225"/>
+    <line x1="200" y1="0" x2="200" y2="300"/>
+    <line x1="400" y1="0" x2="400" y2="300"/>
+    <line x1="600" y1="0" x2="600" y2="300"/>
+    <line x1="800" y1="0" x2="800" y2="300"/>
+    <line x1="1000" y1="0" x2="1000" y2="300"/>
+  </g>
+
+  <!-- Background Animated Cost-Allocation Bars (Right Side) -->
+  <g opacity="0.6">
+    <rect x="880" y="160" width="28" height="110" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="80;120;80" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="190;150;190" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="925" y="120" width="28" height="150" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="150;100;150" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="120;170;120" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="970" y="90" width="28" height="180" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="140;190;140" dur="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="130;80;130" dur="4.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1015" y="140" width="28" height="130" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="110;160;110" dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="160;110;160" dur="3.8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1060" y="100" width="28" height="170" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="170;120;170" dur="4.2s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="100;150;100" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Animated Flow Line -->
+  <path d="M 60 255 Q 350 215, 650 245 T 1140 220" fill="none" stroke="url(#accentGrad)" stroke-width="2.5" stroke-dasharray="10 6" opacity="0.45">
+    <animate attributeName="stroke-dashoffset" values="0;-32" dur="2.5s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Foreground Title & Subtitle (Always on top) -->
+  <rect x="56" y="72" width="6" height="116" rx="3" fill="url(#accentGrad)"/>
+  <text x="84" y="122" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="42" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+    Awesome Labor Costing &amp; Allocation
+  </text>
+  <text x="84" y="166" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="400" fill="#94a3b8">
+    Curated SaaS Platforms, Open-Source Engines &amp; GL Cost-Center Analytics
+  </text>
+</svg>
